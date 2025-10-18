@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f2f2f2; margin: 0; padding: 0;">
+
+    <header class="navbar">
+    <nav class="logo">
+        <img width="50px" src="https://img.freepik.com/free-photo/3d-rendering-planet-earth_23-2150498405.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+       <span> The Indian Travel Guy</span>
+
+      <ul class="nav-links">
+        <li><a href="http://127.0.0.1:5500/Home.html" class="active">HOME</a></li>
+        <li><a href="http://127.0.0.1:5500/Blog.html">BLOG</a></li>
+        <li><a href="#">DESTINATIONS <label for="DESTINATIONS"></label>
+        <select id="DESTINATIONS" name="DESTINATIONS">
+            <option value=""disabled selected>Select</option>
+            <option value="North India">North India</option>
+            <option value="South India">South India</option>
+            <option value="West India">West India</option>
+            <option value="East India">East India</option>
+        </select></a></li>
+        
+        <li><a href="#">CATEGORIES
+        <select id="CATEGORIES" name="CATEGORIES">
+            <option value=""disabled selected>Select</option>
+            <option value="india">BEACHES</option>
+            <option value="usa">BUCKET LIST</option>
+            <option value="japan">HIKES</option>
+            <option value="australia">WATERFALLS</option>
+        </select></a></li>
+        <li><a href="#">GALLERY
+            <select name="GALLERY" id="GALLERY">
+                <option value=""disabled selected>Select</option>
+                <option value="IMAGE GALLERY">IMAGE GALLERY</option>
+                <option value="MY CAMERA GEAR">MY CAMERA GEAR</option>
+            </select>
+        </a></li>
+        <li><a href="http://127.0.0.1:5500/about.html">ABOUT</a></li>
+        <li><a href="http://127.0.0.1:5500/Contact.html">CONTACT</a></li>
+        <li><a href="#" class="search">🔍</a></li>
+      </ul>
+    </nav>
+  </header>
+  <video autoplay loop muted src="3903754-hd_1920_1080_25fps.mp4"></video>
+  <h1 style="text-align: center; background-color:transparent; color: white; padding: 15px;">Contact Us</h1>
+
+  <div style="max-width: 500px; background: white; padding: 20px; margin: 30px auto; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+    <form >
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" style="width: 100%; padding: 8px;"></textarea><br><br>
+
+      <button type="submit" style="background-color: #007b5e; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">Send</button>
+    </form>
+  </div>
+
+</body>
+</html>
